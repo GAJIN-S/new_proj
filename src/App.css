@@ -1,0 +1,107 @@
+.app {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom, #87ceeb, #f0f8ff);
+  min-height: 100vh;
+  padding: 40px;
+}
+
+h1 {
+  color: #333;
+  font-size: 2.5em;
+  margin-bottom: 20px;
+}
+
+.search {
+  margin: 20px auto;
+}
+
+.search input {
+  padding: 12px 15px;
+  width: 250px;
+  border-radius: 5px;
+  border: 2px solid #007bff;
+  font-size: 1em;
+}
+
+.search input:focus {
+  outline: none;
+  border-color: #0056b3;
+  box-shadow: 0 0 5px rgba(0, 86, 179, 0.5);
+}
+
+.search button {
+  padding: 12px 20px;
+  margin-left: 10px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1em;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.search button:hover:not(:disabled) {
+  background-color: #0056b3;
+}
+
+.search button:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
+
+.result {
+  margin-top: 30px;
+  background: white;
+  display: inline-block;
+  padding: 30px 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  max-width: 400px;
+}
+
+.result h2 {
+  color: #333;
+  font-size: 1.8em;
+  margin: 0 0 10px 0;
+}
+
+.result h3 {
+  font-size: 2.5em;
+  color: #ff6b6b;
+  margin: 15px 0;
+}
+
+.description {
+  font-size: 1.1em;
+  color: #666;
+  text-transform: capitalize;
+  margin: 10px 0;
+}
+
+.details {
+  text-align: left;
+  background-color: #f9f9f9;
+  padding: 15px;
+  border-radius: 5px;
+  margin-top: 15px;
+}
+
+.details p {
+  margin: 8px 0;
+  color: #555;
+}
+
+.error {
+  color: #d32f2f;
+  font-weight: bold;
+  font-size: 1.1em;
+  margin-top: 20px;
+  padding: 15px;
+  background-color: #ffebee;
+  border-radius: 5px;
+  display: inline-block;
+}
+
